@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>RGB Color Maker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>RGB Color Maker</h1>
+    <p>赤・緑・青の3つの色を調整して、自分だけの色を作成できます。</p>
+
+    <div class="slider-box">
+      <label>赤 R：<span id="redValue">128</span></label>
+      <input type="range" id="red" min="0" max="255" value="128">
+    </div>
+
+    <div class="slider-box">
+      <label>緑 G：<span id="greenValue">128</span></label>
+      <input type="range" id="green" min="0" max="255" value="128">
+    </div>
+
+    <div class="slider-box">
+      <label>青 B：<span id="blueValue">128</span></label>
+      <input type="range" id="blue" min="0" max="255" value="128">
+    </div>
+
+    <div id="colorBox"></div>
+
+    <p>RGB：<span id="rgbText">rgb(128, 128, 128)</span></p>
+    <p>HEX：<span id="hexText">#808080</span></p>
+
+    <button id="randomBtn">ランダム色</button>
+    <button id="saveBtn">色を保存</button>
+    <button id="darkBtn">🌙 ダークモード</button>
+
+    <h2>保存した色</h2>
+    <div id="savedColors"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
